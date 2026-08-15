@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parasa Haritha — Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== Top Editor Tab Bar (primary nav) ===== -->
+<header class="tabbar" id="tabbar">
+  <div class="tabbar-brand">
+    <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-teal"></span>
+    <span class="brand-name">haritha-portfolio</span>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-target="home">home.js</button>
+    <button class="tab" data-target="about">about.js</button>
+    <button class="tab" data-target="education">education.js</button>
+    <button class="tab" data-target="skills">skills.js</button>
+    <button class="tab" data-target="projects">projects.js</button>
+    <button class="tab" data-target="internships">internships.js</button>
+    <button class="tab" data-target="certifications">certifications.js</button>
+    <button class="tab" data-target="contact">contact.js</button>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+  <!-- ===== HOME / HERO ===== -->
+  <section id="home" class="section hero">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <p class="eyebrow">// welcome to my portfolio</p>
+        <div class="code-card" aria-hidden="false">
+          <div class="code-card-header">
+            <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-teal"></span>
+            <span class="code-card-title">developer.js</span>
+          </div>
+          <pre class="code-block"><code><span id="typedCode"></span><span class="cursor">&#9608;</span></code></pre>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-target="projects">View Projects</button>
+          <button class="btn btn-outline" data-target="contact">Get In Touch</button>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/HarithaParasa" target="_blank" rel="noopener" class="social-chip">GitHub</a>
+          <a href="https://www.linkedin.com/in/haritha-parasa-679464354" target="_blank" rel="noopener" class="social-chip">LinkedIn</a>
+          <a href="mailto:parasaharitha321@gmail.com" class="social-chip">Email</a>
+          <a href="tel:+919701378469" class="social-chip">Call</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar-card">
+          <div class="avatar-ring">
+            <span class="avatar-initials">PH</span>
+          </div>
+          <p class="avatar-caption">status: <span class="accent-teal">available_for_opportunities</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">scroll to explore <span class="arrow">&#8595;</span></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <p class="section-comment">// about</p>
+    <h2 class="section-title">Who I Am</h2>
+    <div class="about-grid reveal">
+      <div class="docstring-card">
+        <p>"""</p>
+        <p>Aspiring Software Developer with a strong foundation in Java and Web
+        Development, and a growing enthusiasm for AI and Machine Learning.
+        Passionate about building clean, efficient, and user-friendly
+        applications, and constantly exploring new technologies to grow as
+        a developer.</p>
+        <p>"""</p>
+      </div>
+      <div class="facts-card">
+        <div class="fact-row"><span class="fact-key">role</span><span class="fact-value">B.Tech CSE Student</span></div>
+        <div class="fact-row"><span class="fact-key">focus</span><span class="fact-value">Java · Web Development</span></div>
+        <div class="fact-row"><span class="fact-key">exploring</span><span class="fact-value">AI &amp; Machine Learning</span></div>
+        <div class="fact-row"><span class="fact-key">goal</span><span class="fact-value">Software Developer role</span></div>
+        <div class="fact-row"><span class="fact-key">location</span><span class="fact-value">Eluru, Andhra Pradesh</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <p class="section-comment">// education</p>
+    <h2 class="section-title">Academic Journey</h2>
+    <div class="edu-grid reveal">
+      <div class="edu-card edu-card-current">
+        <div class="edu-card-header">
+          <span class="dot dot-teal"></span>
+          <span class="edu-filename">btech.edu</span>
+          <span class="edu-badge">current</span>
+        </div>
+        <h3>B.Tech — Computer Science &amp; Engineering</h3>
+        <p class="edu-institute">Ramachandra College of Engineering, Eluru</p>
+        <div class="edu-meta">
+          <span class="meta-chip">2023 – 2027</span>
+          <span class="meta-chip meta-score">CGPA 9.08</span>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card-header">
+          <span class="dot dot-amber"></span>
+          <span class="edu-filename">intermediate.edu</span>
+        </div>
+        <h3>Intermediate — MPC</h3>
+        <p class="edu-institute">Sri Chaitanya Junior College, Eluru</p>
+        <div class="edu-meta">
+          <span class="meta-chip">2021 – 2023</span>
+          <span class="meta-chip meta-score">9.35 GPA</span>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-card-header">
+          <span class="dot dot-red"></span>
+          <span class="edu-filename">ssc.edu</span>
+        </div>
+        <h3>SSC</h3>
+        <p class="edu-institute">Manasa English Medium High School, Bhimadole</p>
+        <div class="edu-meta">
+          <span class="meta-chip">2021</span>
+          <span class="meta-chip meta-score">9.8 GPA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <p class="section-comment">// skills</p>
+    <h2 class="section-title">What I Work With</h2>
+    <div class="folder-list reveal">
+
+      <div class="folder open" data-folder>
+        <button class="folder-header" data-folder-toggle>
+          <span class="folder-icon">&#9656;</span>
+          <span class="folder-name">languages/</span>
+          <span class="folder-count">3</span>
+        </button>
+        <div class="folder-body">
+          <span class="chip">Java</span>
+          <span class="chip">Python</span>
+          <span class="chip">C</span>
+        </div>
+      </div>
+
+      <div class="folder open" data-folder>
+        <button class="folder-header" data-folder-toggle>
+          <span class="folder-icon">&#9656;</span>
+          <span class="folder-name">web/</span>
+          <span class="folder-count">3</span>
+        </button>
+        <div class="folder-body">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="folder open" data-folder>
+        <button class="folder-header" data-folder-toggle>
+          <span class="folder-icon">&#9656;</span>
+          <span class="folder-name">tools/</span>
+          <span class="folder-count">3</span>
+        </button>
+        <div class="folder-body">
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">VS Code</span>
+        </div>
+      </div>
+
+      <div class="folder open" data-folder>
+        <button class="folder-header" data-folder-toggle>
+          <span class="folder-icon">&#9656;</span>
+          <span class="folder-name">soft-skills/</span>
+          <span class="folder-count">4</span>
+        </button>
+        <div class="folder-body">
+          <span class="chip">Problem Solving</span>
+          <span class="chip">Team Collaboration</span>
+          <span class="chip">Adaptability</span>
+          <span class="chip">Communication</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <p class="section-comment">// projects</p>
+    <h2 class="section-title">Featured Work</h2>
+    <div class="project-grid reveal">
+
+      <div class="project-card">
+        <div class="project-banner">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="8" width="24" height="32" rx="3" stroke="white" stroke-width="2.2"/>
+            <rect x="18" y="4" width="12" height="7" rx="2" fill="white"/>
+            <path d="M17 24l5 5 9-11" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="project-header">
+          <span class="lang-dot" style="background:#f1e05a"></span>
+          <span class="project-filename">resolve-now.js</span>
+        </div>
+        <h3>Resolve Now</h3>
+        <p class="project-sub">Online Complaint Management System</p>
+        <p class="project-desc">A web-based complaint management system with complaint
+        registration and status tracking features.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-banner">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="15" y="15" width="18" height="18" rx="3" stroke="white" stroke-width="2.2"/>
+            <circle cx="24" cy="24" r="4" stroke="white" stroke-width="2.2"/>
+            <path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M38 38l-6-6M38 10l-6 6M10 38l6-6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="project-header">
+          <span class="lang-dot" style="background:#3572A5"></span>
+          <span class="project-filename">startup-planner.py</span>
+        </div>
+        <h3>Hierarchical Multi-Agent Startup Planner</h3>
+        <p class="project-sub">Agentic AI System</p>
+        <p class="project-desc">An AI-based multi-agent application with agent
+        coordination for structured startup planning.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">Agentic AI</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-banner">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 22a8 8 0 0 0-15.4-2.9A6.5 6.5 0 0 0 17 32h15a6 6 0 0 0 0-12 6 6 0 0 0-0.6 0z" stroke="white" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M16 36l-2 4M24 36l-2 4M32 36l-2 4" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="project-header">
+          <span class="lang-dot" style="background:#3572A5"></span>
+          <span class="project-filename">flood-prediction.py</span>
+        </div>
+        <h3>Flood Prediction System</h3>
+        <p class="project-sub">Machine Learning</p>
+        <p class="project-desc">An AI/ML-based flood risk prediction application using
+        Decision Tree, Random Forest, and KNN algorithms, deployed with Flask
+        for real-time prediction.</p>
+        <div class="project-tags">
+          <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">ML</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-banner">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 6c6 8 11 14.5 11 20.5A11 11 0 1 1 13 26.5C13 20.5 18 14 24 6z" stroke="white" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M18 28a6 6 0 0 0 6 6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="project-header">
+          <span class="lang-dot" style="background:#56D4C1"></span>
+          <span class="project-filename">water-facilities.md</span>
+        </div>
+        <h3>Water Facilities &amp; Drinking Water Availability</h3>
+        <p class="project-sub">Community Service Project · Team Leader</p>
+        <p class="project-desc">Led a community service project assessing water
+        facilities and drinking water availability, coordinating the team
+        from research to reporting.</p>
+        <div class="project-tags">
+          <span class="tag">CSP</span><span class="tag">Leadership</span><span class="tag">Research</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== INTERNSHIPS ===== -->
+  <section id="internships" class="section">
+    <p class="section-comment">// internships</p>
+    <h2 class="section-title">Internships</h2>
+
+    <div class="exp-grid reveal">
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <h3>Java Developer</h3>
+          <span class="meta-chip">Jun – Aug 2025</span>
+        </div>
+        <p class="exp-company">Alfido Tech</p>
+        <ul class="exp-list">
+          <li>Worked on Java application development tasks over a 2-month internship</li>
+          <li>Practiced core Java programming and problem-solving exercises</li>
+        </ul>
+      </div>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <h3>Artificial Intelligence Intern</h3>
+          <span class="meta-chip">May – Jun 2025</span>
+        </div>
+        <p class="exp-company">SkillDzire</p>
+        <ul class="exp-list">
+          <li>Completed a short-term internship exploring core AI concepts</li>
+          <li>Built foundational understanding of AI applications and workflows</li>
+        </ul>
+      </div>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <h3>Google Cloud Generative AI Intern</h3>
+          <span class="meta-chip">2 months</span>
+        </div>
+        <p class="exp-company">SmartBridge (in collaboration with Google for Developers &amp; APSCHE)</p>
+        <ul class="exp-list">
+          <li>Completed a virtual internship program on Google Cloud Generative AI</li>
+          <li>Explored generative AI concepts and tools on Google Cloud</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section">
+    <p class="section-comment">// certifications</p>
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cert-grid reveal">
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-teal"></span>
+          <span class="cert-filename">csa.cert</span>
+        </div>
+        <h3>ServiceNow Certified System Administrator (CSA)</h3>
+        <p class="cert-issuer">ServiceNow</p>
+        <span class="meta-chip">Issued Jun 29, 2026</span>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-teal"></span>
+          <span class="cert-filename">cad.cert</span>
+        </div>
+        <h3>ServiceNow Certified Application Developer (CAD)</h3>
+        <p class="cert-issuer">ServiceNow</p>
+        <span class="meta-chip">Issued Jul 4, 2026</span>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-amber"></span>
+          <span class="cert-filename">c-programming.cert</span>
+        </div>
+        <h3>C for Everyone: Programming Fundamentals</h3>
+        <p class="cert-issuer">UC Santa Cruz · Coursera</p>
+        <span class="meta-chip">Completed Jan 10, 2024</span>
+        <a class="cert-verify" href="https://coursera.org/verify/8PXRXVXDLHQ4" target="_blank" rel="noopener">Verify &#8599;</a>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-amber"></span>
+          <span class="cert-filename">python.cert</span>
+        </div>
+        <h3>Python Programming</h3>
+        <p class="cert-issuer">Reliance Foundation Skilling Academy · Skill India Digital Hub</p>
+        <span class="meta-chip">Completed Sep 20, 2025 · 90 hrs</span>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-red"></span>
+          <span class="cert-filename">ai-fundamentals.cert</span>
+        </div>
+        <h3>Artificial Intelligence Fundamentals</h3>
+        <p class="cert-issuer">IBM SkillsBuild</p>
+        <span class="meta-chip">Issued Oct 13, 2025</span>
+        <a class="cert-verify" href="https://www.credly.com/badges/7db44801-5a40-4b7e-9d96-c8fabd4d8fe2" target="_blank" rel="noopener">Verify &#8599;</a>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-card-header">
+          <span class="dot dot-red"></span>
+          <span class="cert-filename">oracle-foundations.cert</span>
+        </div>
+        <h3>Oracle Certified Foundations Associate</h3>
+        <p class="cert-issuer">Oracle University</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <p class="section-comment">// contact</p>
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="contact-grid reveal">
+      <p class="contact-intro">Open to Software Developer opportunities — reach out
+      and let's talk.</p>
+      <div class="contact-card">
+        <a class="contact-row" href="tel:+919701378469">
+          <span class="fact-key">phone</span>
+          <span class="fact-value">+91 97013 78469</span>
+        </a>
+        <a class="contact-row" href="mailto:parasaharitha321@gmail.com">
+          <span class="fact-key">email</span>
+          <span class="fact-value">parasaharitha321@gmail.com</span>
+        </a>
+        <a class="contact-row" href="https://github.com/HarithaParasa" target="_blank" rel="noopener">
+          <span class="fact-key">github</span>
+          <span class="fact-value">github.com/HarithaParasa</span>
+        </a>
+        <a class="contact-row" href="https://www.linkedin.com/in/haritha-parasa-679464354" target="_blank" rel="noopener">
+          <span class="fact-key">linkedin</span>
+          <span class="fact-value">in/haritha-parasa</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>// built by Parasa Haritha</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
